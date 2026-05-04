@@ -1,0 +1,80 @@
+
+Epoch 1/10
+Train loss: 0.2769
+Val Loss  : 0.1058
+Clip Acc  : 0.9611
+Clip Prec : 0.6042
+Clip Rec  : 1.0000
+Clip F1   : 0.7532
+
+Epoch 2/10
+Train loss: 0.2101
+Val Loss  : 0.1066
+Clip Acc  : 0.9631
+Clip Prec : 0.6170
+Clip Rec  : 1.0000
+Clip F1   : 0.7632
+
+Epoch 3/10
+Train loss: 0.1809
+Val Loss  : 0.0674
+Clip Acc  : 0.9775
+Clip Prec : 0.7500
+Clip Rec  : 0.9310
+Clip F1   : 0.8308
+
+Epoch 4/10
+Train loss: 0.1796
+Val Loss  : 0.0637
+Clip Acc  : 0.9775
+Clip Prec : 0.7500
+Clip Rec  : 0.9310
+Clip F1   : 0.8308
+
+Epoch 5/10
+Train loss: 0.1630
+Val Loss  : 0.0749
+Clip Acc  : 0.9713
+Clip Prec : 0.6829
+Clip Rec  : 0.9655
+Clip F1   : 0.8000
+
+Epoch 6/10
+Train loss: 0.1713
+Val Loss  : 0.1062
+Clip Acc  : 0.9754
+Clip Prec : 0.7179
+Clip Rec  : 0.9655
+Clip F1   : 0.8235
+
+Epoch 7/10
+Train loss: 0.1501
+Val Loss  : 0.0668
+Clip Acc  : 0.9775
+Clip Prec : 0.7500
+Clip Rec  : 0.9310
+Clip F1   : 0.8308
+
+Epoch 8/10
+Train loss: 0.1595
+Val Loss  : 0.0790
+Clip Acc  : 0.9754
+Clip Prec : 0.7179
+Clip Rec  : 0.9655
+Clip F1   : 0.8235
+
+Epoch 9/10
+Train loss: 0.1630
+Val Loss  : 0.0705
+Clip Acc  : 0.9754
+Clip Prec : 0.7429
+Clip Rec  : 0.8966
+Clip F1   : 0.8125
+
+Epoch 10/10
+Train loss: 0.1606
+Val Loss  : 0.0944
+Clip Acc  : 0.9713
+Clip Prec : 0.6744
+Clip Rec  : 1.0000
+Clip F1   : 0.8056

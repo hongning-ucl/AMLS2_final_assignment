@@ -1,0 +1,10 @@
+# ignore pic
+data/raw/
+*.png
+
+
+# ignore enviroment
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+*.pt

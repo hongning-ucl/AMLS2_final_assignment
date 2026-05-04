@@ -1,0 +1,82 @@
+
+Epoch 1/10
+Train loss: 0.3195
+Val Loss  : 0.1099
+Clip Acc  : 0.9447
+Clip Prec : 0.5179
+Clip Rec  : 1.0000
+Clip F1   : 0.6824
+
+Epoch 2/10
+Train loss: 0.2588
+Val Loss  : 0.1450
+Clip Acc  : 0.9549
+Clip Prec : 0.5686
+Clip Rec  : 1.0000
+Clip F1   : 0.7250
+
+Epoch 3/10
+Train loss: 0.1978
+Val Loss  : 0.1237
+Clip Acc  : 0.9672
+Clip Prec : 0.6444
+Clip Rec  : 1.0000
+Clip F1   : 0.7838
+
+Epoch 4/10
+Train loss: 0.1760
+Val Loss  : 0.0733
+Clip Acc  : 0.9795
+Clip Prec : 0.7568
+Clip Rec  : 0.9655
+Clip F1   : 0.8485
+
+Epoch 5/10
+Train loss: 0.1551
+Val Loss  : 0.0618
+Clip Acc  : 0.9795
+Clip Prec : 0.7568
+Clip Rec  : 0.9655
+Clip F1   : 0.8485
+
+Epoch 6/10
+Train loss: 0.1309
+Val Loss  : 0.0693
+Clip Acc  : 0.9775
+Clip Prec : 0.7250
+Clip Rec  : 1.0000
+Clip F1   : 0.8406
+
+Epoch 7/10
+Train loss: 0.1196
+Val Loss  : 0.0686
+Clip Acc  : 0.9775
+Clip Prec : 0.7500
+Clip Rec  : 0.9310
+Clip F1   : 0.8308
+
+Epoch 8/10
+Train loss: 0.1116
+Val Loss  : 0.1023
+Clip Acc  : 0.9693
+Clip Prec : 0.6591
+Clip Rec  : 1.0000
+Clip F1   : 0.7945
+
+Epoch 9/10
+Train loss: 0.0903
+Val Loss  : 0.0782
+Clip Acc  : 0.9795
+Clip Prec : 0.7436
+Clip Rec  : 1.0000
+Clip F1   : 0.8529
+
+Epoch 10/10
+Train loss: 0.1224
+Val Loss  : 0.0747
+Clip Acc  : 0.9754
+Clip Prec : 0.7073
+Clip Rec  : 1.0000
+Clip F1   : 0.8286
+
+Final Episode Metrics: {'f1': 0.5, 'accuracy': 0.8571428571428571, 'precision': 0.3333333333333333, 'recall': 1.0}
