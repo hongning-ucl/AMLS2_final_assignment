@@ -1,0 +1,255 @@
+
+============================================================
+ >>> STARTING EXPERIMENT: SEQUENCE LENGTH = 8 <<< 
+============================================================
+
+Epoch 1/10
+Train loss: 0.1886
+Val Loss  : 0.1572
+Clip Acc  : 0.9141
+Clip Prec : 0.6875
+Clip Rec  : 0.2444
+Clip F1   : 0.3607
+
+Epoch 2/10
+Train loss: 0.1478
+Val Loss  : 0.1510
+Clip Acc  : 0.9119
+Clip Prec : 1.0000
+Clip Rec  : 0.1111
+Clip F1   : 0.2000
+
+Epoch 3/10
+Train loss: 0.1326
+Val Loss  : 0.1503
+Clip Acc  : 0.9163
+Clip Prec : 0.7692
+Clip Rec  : 0.2222
+Clip F1   : 0.3448
+
+Epoch 4/10
+Train loss: 0.1222
+Val Loss  : 0.1846
+Clip Acc  : 0.9185
+Clip Prec : 0.8333
+Clip Rec  : 0.2222
+Clip F1   : 0.3509
+
+Epoch 5/10
+Train loss: 0.1258
+Val Loss  : 0.1762
+Clip Acc  : 0.9163
+Clip Prec : 0.6842
+Clip Rec  : 0.2889
+Clip F1   : 0.4062
+
+Epoch 6/10
+Train loss: 0.1169
+Val Loss  : 0.1694
+Clip Acc  : 0.9185
+Clip Prec : 0.7222
+Clip Rec  : 0.2889
+Clip F1   : 0.4127
+
+Epoch 7/10
+Train loss: 0.1064
+Val Loss  : 0.1565
+Clip Acc  : 0.9229
+Clip Prec : 0.6667
+Clip Rec  : 0.4444
+Clip F1   : 0.5333
+
+Epoch 8/10
+Train loss: 0.1076
+Val Loss  : 0.1739
+Clip Acc  : 0.9207
+Clip Prec : 0.8462
+Clip Rec  : 0.2444
+Clip F1   : 0.3793
+
+Epoch 9/10
+Train loss: 0.1031
+Val Loss  : 0.1914
+Clip Acc  : 0.9295
+Clip Prec : 0.8095
+Clip Rec  : 0.3778
+Clip F1   : 0.5152
+
+Epoch 10/10
+Train loss: 0.1033
+Val Loss  : 0.1266
+Clip Acc  : 0.9449
+Clip Prec : 0.7273
+Clip Rec  : 0.7111
+Clip F1   : 0.7191
+Model saved to outputs/models/cnn_lstm_exp_8.pt
+
+============================================================
+ >>> STARTING EXPERIMENT: SEQUENCE LENGTH = 16 <<< 
+============================================================
+
+Epoch 1/10
+Train loss: 0.2599
+Val Loss  : 0.1377
+Clip Acc  : 0.9207
+Clip Prec : 0.7143
+Clip Rec  : 0.4348
+Clip F1   : 0.5405
+
+Epoch 2/10
+Train loss: 0.1698
+Val Loss  : 0.1347
+Clip Acc  : 0.9417
+Clip Prec : 0.7561
+Clip Rec  : 0.6739
+Clip F1   : 0.7126
+
+Epoch 3/10
+Train loss: 0.1679
+Val Loss  : 0.2196
+Clip Acc  : 0.9138
+Clip Prec : 0.7368
+Clip Rec  : 0.3043
+Clip F1   : 0.4308
+
+Epoch 4/10
+Train loss: 0.1504
+Val Loss  : 0.1712
+Clip Acc  : 0.9161
+Clip Prec : 0.7273
+Clip Rec  : 0.3478
+Clip F1   : 0.4706
+
+Epoch 5/10
+Train loss: 0.1329
+Val Loss  : 0.1346
+Clip Acc  : 0.9417
+Clip Prec : 0.7561
+Clip Rec  : 0.6739
+Clip F1   : 0.7126
+
+Epoch 6/10
+Train loss: 0.1463
+Val Loss  : 0.2375
+Clip Acc  : 0.9207
+Clip Prec : 0.7500
+Clip Rec  : 0.3913
+Clip F1   : 0.5143
+
+Epoch 7/10
+Train loss: 0.1514
+Val Loss  : 0.1700
+Clip Acc  : 0.9138
+Clip Prec : 0.8000
+Clip Rec  : 0.2609
+Clip F1   : 0.3934
+
+Epoch 8/10
+Train loss: 0.1254
+Val Loss  : 0.2081
+Clip Acc  : 0.9138
+Clip Prec : 0.9091
+Clip Rec  : 0.2174
+Clip F1   : 0.3509
+
+Epoch 9/10
+Train loss: 0.1368
+Val Loss  : 0.1290
+Clip Acc  : 0.9417
+Clip Prec : 0.7333
+Clip Rec  : 0.7174
+Clip F1   : 0.7253
+
+Epoch 10/10
+Train loss: 0.1249
+Val Loss  : 0.1758
+Clip Acc  : 0.9301
+Clip Prec : 0.7222
+Clip Rec  : 0.5652
+Clip F1   : 0.6341
+Model saved to outputs/models/cnn_lstm_exp_16.pt
+
+============================================================
+ >>> STARTING EXPERIMENT: SEQUENCE LENGTH = 20 <<< 
+============================================================
+
+Epoch 1/10
+Train loss: 0.2480
+Val Loss  : 0.1805
+Clip Acc  : 0.8967
+Clip Prec : 0.0000
+Clip Rec  : 0.0000
+Clip F1   : 0.0000
+
+Epoch 2/10
+Train loss: 0.1643
+Val Loss  : 0.1293
+Clip Acc  : 0.9319
+Clip Prec : 0.7027
+Clip Rec  : 0.5909
+Clip F1   : 0.6420
+
+Epoch 3/10
+Train loss: 0.1488
+Val Loss  : 0.1174
+Clip Acc  : 0.9437
+Clip Prec : 0.7381
+Clip Rec  : 0.7045
+Clip F1   : 0.7209
+
+Epoch 4/10
+Train loss: 0.1413
+Val Loss  : 0.2192
+Clip Acc  : 0.9155
+Clip Prec : 0.9000
+Clip Rec  : 0.2045
+Clip F1   : 0.3333
+
+Epoch 5/10
+Train loss: 0.1680
+Val Loss  : 0.3535
+Clip Acc  : 0.9014
+Clip Prec : 1.0000
+Clip Rec  : 0.0455
+Clip F1   : 0.0870
+
+Epoch 6/10
+Train loss: 0.1330
+Val Loss  : 0.1611
+Clip Acc  : 0.9437
+Clip Prec : 0.8125
+Clip Rec  : 0.5909
+Clip F1   : 0.6842
+
+Epoch 7/10
+Train loss: 0.1370
+Val Loss  : 0.1425
+Clip Acc  : 0.9413
+Clip Prec : 0.7317
+Clip Rec  : 0.6818
+Clip F1   : 0.7059
+
+Epoch 8/10
+Train loss: 0.1161
+Val Loss  : 0.1713
+Clip Acc  : 0.9249
+Clip Prec : 0.7500
+Clip Rec  : 0.4091
+Clip F1   : 0.5294
+
+Epoch 9/10
+Train loss: 0.1298
+Val Loss  : 0.1920
+Clip Acc  : 0.9272
+Clip Prec : 0.7826
+Clip Rec  : 0.4091
+Clip F1   : 0.5373
+
+Epoch 10/10
+Train loss: 0.1338
+Val Loss  : 0.1769
+Clip Acc  : 0.9319
+Clip Prec : 0.7778
+Clip Rec  : 0.4773
+Clip F1   : 0.5915
+Model saved to outputs/models/cnn_lstm_exp_20.pt

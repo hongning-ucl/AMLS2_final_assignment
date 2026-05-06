@@ -1,0 +1,48 @@
+
+============================================================
+ >>> RESNET EXPERIMENT: SEQ_LEN = 20, BS = 2 <<< 
+============================================================
+
+Epoch 1/10
+Train loss: 0.3248 | Val loss: 0.1780
+Clip F1: 0.0000 | Acc: 0.8967
+
+Epoch 2/10
+Train loss: 0.2131 | Val loss: 0.1335
+Clip F1: 0.0000 | Acc: 0.8967
+
+Epoch 3/10
+Train loss: 0.1847 | Val loss: 0.1476
+Clip F1: 0.0000 | Acc: 0.8967
+
+Epoch 4/10
+Train loss: 0.1962 | Val loss: 0.1406
+Clip F1: 0.0000 | Acc: 0.8967
+
+Epoch 5/10
+Train loss: 0.1791 | Val loss: 0.1252
+Clip F1: 0.0000 | Acc: 0.8967
+
+Epoch 6/10
+Train loss: 0.1725 | Val loss: 0.1304
+Clip F1: 0.0000 | Acc: 0.8967
+
+Epoch 7/10
+Train loss: 0.1443 | Val loss: 0.1314
+Clip F1: 0.6914 | Acc: 0.9413
+
+Epoch 8/10
+Train loss: 0.1549 | Val loss: 0.1268
+Clip F1: 0.4839 | Acc: 0.9249
+
+Epoch 9/10
+Train loss: 0.1457 | Val loss: 0.1407
+Clip F1: 0.5429 | Acc: 0.9249
+
+Epoch 10/10
+Train loss: 0.1589 | Val loss: 0.1304
+Clip F1: 0.6027 | Acc: 0.9319
+
+[Analysis] Generating ResNet detailed report: outputs/case_study/resnet_analysis_bs2_len20.csv
+[Analysis] Done! Saved 426 records.
+Model weight saved to outputs/models/resnet_flatten_exp_bs2_20.pt

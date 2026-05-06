@@ -4,10 +4,29 @@ Project: Fall Detection with Temporal Modeling
 ==================================================
 1. Dataset Preparation
 ==================================================
-The dataset is sourced from the UR Fall Detection Dataset (cam0 RGB).
-https://www.kaggle.com/datasets/waqarahmed21/fall-detection
-Since the original dataset only provides episode-level labels (Fall / ADL), it 
-lacks frame-level annotations required for deep temporal modeling.
+The dataset is sourced from the UR Fall Detection Dataset (cam0 RGB). 
+- Download Link: https://www.kaggle.com/datasets/waqarahmed21/fall-detection
+
+Data Directory Setup:
+To run the preprocessing and training scripts, please organize the downloaded data as follows:
+1. Create a folder named 'raw' inside the 'data/' directory.
+2. Place the unzipped dataset folder (e.g., 'UR_fall_detection_dataset_cam0_rgb') into 'data/raw/'.
+
+The resulting structure should look like this:
+
+AMLS_final_assignment/
+├── data/
+│   ├── raw/
+│   │   └── UR_fall_detection_dataset_cam0_rgb/  <-- Place downloaded images here
+│   └── processed/
+│       ├── metadata.csv
+│       └── metadata_refined.csv
+├── src/
+├── main.py
+└── README.md
+
+Annotation & Metadata:
+Since the original dataset only provides episode-level labels (Fall / ADL), it lacks the frame-level precision required for deep temporal modeling.
 
 To address this:
 1. Metadata Generation:

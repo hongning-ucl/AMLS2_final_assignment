@@ -1,0 +1,88 @@
+
+==================================================
+ RESNET BASELINE: Running Fixed Sequence Length 20 
+==================================================
+Train clips: 1686, Val clips: 488[cite: 1]
+
+Epoch 1/10
+Train loss: 0.7574
+Val loss  : 0.0638
+Clip Prec : 0.7576
+Clip Rec  : 0.8621
+Clip Acc  : 0.9754
+Clip F1   : 0.8065
+
+Epoch 2/10
+Train loss: 0.2812
+Val loss  : 0.0723
+Clip Prec : 0.7143
+Clip Rec  : 0.6897
+Clip Acc  : 0.9652
+Clip F1   : 0.7018
+
+Epoch 3/10
+Train loss: 0.2718
+Val loss  : 0.0692
+Clip Prec : 0.7391
+Clip Rec  : 0.5862
+Clip Acc  : 0.9631
+Clip F1   : 0.6538
+
+Epoch 4/10
+Train loss: 0.2638
+Val loss  : 0.1055
+Clip Prec : 0.7037
+Clip Rec  : 0.6552
+Clip Acc  : 0.9631
+Clip F1   : 0.6786
+
+Epoch 5/10
+Train loss: 0.2709
+Val loss  : 0.0917
+Clip Prec : 1.0000
+Clip Rec  : 0.1724
+Clip Acc  : 0.9508
+Clip F1   : 0.2941
+
+Epoch 6/10
+Train loss: 0.2599
+Val loss  : 0.1052
+Clip Prec : 1.0000
+Clip Rec  : 0.1379
+Clip Acc  : 0.9488
+Clip F1   : 0.2424
+
+Epoch 7/10
+Train loss: 0.2754
+Val loss  : 0.1243
+Clip Prec : 0.0000
+Clip Rec  : 0.0000
+Clip Acc  : 0.9406
+Clip F1   : 0.0000
+
+Epoch 8/10
+Train loss: 0.2732
+Val loss  : 0.0886
+Clip Prec : 0.0000
+Clip Rec  : 0.0000
+Clip Acc  : 0.9406
+Clip F1   : 0.0000
+
+Epoch 9/10
+Train loss: 0.2818
+Val loss  : 0.1268
+Clip Prec : 0.0000
+Clip Rec  : 0.0000
+Clip Acc  : 0.9406
+Clip F1   : 0.0000
+
+Epoch 10/10
+Train loss: 0.2501
+Val loss  : 0.0900
+Clip Prec : 0.0000
+Clip Rec  : 0.0000
+Clip Acc  : 0.9406
+Clip F1   : 0.0000
+
+Final episode-level metrics:
+{'accuracy': 0.9285714285714286, 'precision': 0.0, 'recall': 0.0, 'f1': 0.0}

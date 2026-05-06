@@ -1,0 +1,172 @@
+
+========================================
+开始实验: Sequence Length=20, Batch Size=2
+========================================
+
+Epoch 1/10
+Train loss: 0.2596
+Val Loss  : 0.1697
+Clip Acc  : 0.9061
+Clip Prec : 1.0000
+Clip Rec  : 0.0909
+Clip F1   : 0.1667
+
+Epoch 2/10
+Train loss: 0.1842
+Val Loss  : 0.1429
+Clip Acc  : 0.9202
+Clip Prec : 0.6923
+Clip Rec  : 0.4091
+Clip F1   : 0.5143
+
+Epoch 3/10
+Train loss: 0.1629
+Val Loss  : 0.1946
+Clip Acc  : 0.9272
+Clip Prec : 0.8095
+Clip Rec  : 0.3864
+Clip F1   : 0.5231
+
+Epoch 4/10
+Train loss: 0.1295
+Val Loss  : 0.2250
+Clip Acc  : 0.9296
+Clip Prec : 0.8500
+Clip Rec  : 0.3864
+Clip F1   : 0.5312
+
+Epoch 5/10
+Train loss: 0.1303
+Val Loss  : 0.1771
+Clip Acc  : 0.9272
+Clip Prec : 0.7097
+Clip Rec  : 0.5000
+Clip F1   : 0.5867
+
+Epoch 6/10
+Train loss: 0.1240
+Val Loss  : 0.1494
+Clip Acc  : 0.9366
+Clip Prec : 0.7429
+Clip Rec  : 0.5909
+Clip F1   : 0.6582
+
+Epoch 7/10
+Train loss: 0.1154
+Val Loss  : 0.1619
+Clip Acc  : 0.9460
+Clip Prec : 0.7442
+Clip Rec  : 0.7273
+Clip F1   : 0.7356
+
+Epoch 8/10
+Train loss: 0.0992
+Val Loss  : 0.1585
+Clip Acc  : 0.9319
+Clip Prec : 0.7143
+Clip Rec  : 0.5682
+Clip F1   : 0.6329
+
+Epoch 9/10
+Train loss: 0.1096
+Val Loss  : 0.1457
+Clip Acc  : 0.9413
+Clip Prec : 0.8065
+Clip Rec  : 0.5682
+Clip F1   : 0.6667
+
+Epoch 10/10
+Train loss: 0.0797
+Val Loss  : 0.2662
+Clip Acc  : 0.9272
+Clip Prec : 0.7407
+Clip Rec  : 0.4545
+Clip F1   : 0.5634
+正在生成详细分析报告至: outputs/case_study/analysis_results_bs2_len20.csv
+分析完成，共记录 426 条数据。
+
+========================================
+开始实验: Sequence Length=20, Batch Size=4
+========================================
+
+Epoch 1/10
+Train loss: 0.2104
+Val Loss  : 0.2282
+Clip Acc  : 0.9061
+Clip Prec : 1.0000
+Clip Rec  : 0.0909
+Clip F1   : 0.1667
+
+Epoch 2/10
+Train loss: 0.1650
+Val Loss  : 0.1574
+Clip Acc  : 0.9343
+Clip Prec : 0.6905
+Clip Rec  : 0.6591
+Clip F1   : 0.6744
+
+Epoch 3/10
+Train loss: 0.1322
+Val Loss  : 0.2342
+Clip Acc  : 0.9155
+Clip Prec : 0.9000
+Clip Rec  : 0.2045
+Clip F1   : 0.3333
+
+Epoch 4/10
+Train loss: 0.1151
+Val Loss  : 0.1142
+Clip Acc  : 0.9413
+Clip Prec : 0.7021
+Clip Rec  : 0.7500
+Clip F1   : 0.7253
+
+Epoch 5/10
+Train loss: 0.1004
+Val Loss  : 0.1361
+Clip Acc  : 0.9366
+Clip Prec : 0.7429
+Clip Rec  : 0.5909
+Clip F1   : 0.6582
+
+Epoch 6/10
+Train loss: 0.0838
+Val Loss  : 0.1126
+Clip Acc  : 0.9319
+Clip Prec : 0.7027
+Clip Rec  : 0.5909
+Clip F1   : 0.6420
+
+Epoch 7/10
+Train loss: 0.0808
+Val Loss  : 0.1511
+Clip Acc  : 0.9366
+Clip Prec : 0.9474
+Clip Rec  : 0.4091
+Clip F1   : 0.5714
+
+Epoch 8/10
+Train loss: 0.0836
+Val Loss  : 0.1137
+Clip Acc  : 0.9390
+Clip Prec : 0.7250
+Clip Rec  : 0.6591
+Clip F1   : 0.6905
+
+Epoch 9/10
+Train loss: 0.0957
+Val Loss  : 0.1943
+Clip Acc  : 0.9390
+Clip Prec : 0.9091
+Clip Rec  : 0.4545
+Clip F1   : 0.6061
+
+Epoch 10/10
+Train loss: 0.0796
+Val Loss  : 0.1493
+Clip Acc  : 0.9413
+Clip Prec : 0.8519
+Clip Rec  : 0.5227
+Clip F1   : 0.6479
+正在生成详细分析报告至: outputs/case_study/analysis_results_bs4_len20.csv
+分析完成，共记录 426 条数据。
